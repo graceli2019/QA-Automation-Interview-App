@@ -1,0 +1,522 @@
+{
+  "uiAutomation": [
+    {
+      "question": "How do you locate elements in Playwright?",
+      "answer": "I typically use Playwright’s build-in selectors as my first approach to locate elements, since they are based on user-facing attributes and tend to be more stable and maintainable.\n\nFor example:\n\ngetByRole for buttons and links\ngetByPlaceholder for input fields\ngetByText for messages or visible content\n\nIf those are not suitable, I then fall back to more specific locators such as CSS selectors or XPath to ensure uniqueness and reliability.",
+      "type": "uiAutomation"
+    },
+    {
+      "question": "What is the Page Object Model (POM)?",
+      "answer": "A design pattern that abstracts UI interactions into reusable classes.",
+      "type": "uiAutomation"
+    },
+    {
+      "question": "How do you handle dynamic elements in UI automation?",
+      "answer": "Use stable selectors and wait for elements to appear or change.",
+      "type": "uiAutomation"
+    },
+    {
+      "question": "How do you test file uploads in Playwright?",
+      "answer": "Use page.setInputFiles to set files for upload elements.",
+      "type": "uiAutomation"
+    },
+    {
+      "question": "How do you test responsive layouts?",
+      "answer": "Set viewport sizes and test UI at different resolutions.",
+      "type": "uiAutomation"
+    },
+    {
+      "question": "How do you handle pop-ups and dialogs?",
+      "answer": "Use page.on('dialog', ...) to handle dialogs and pop-ups.",
+      "type": "uiAutomation"
+    },
+    {
+      "question": "How do you test drag and drop functionality?",
+      "answer": "Use page.dragAndDrop(source, target) in Playwright.",
+      "type": "uiAutomation"
+    },
+    {
+      "question": "How do you test keyboard shortcuts?",
+      "answer": "Use page.keyboard.press('Key') to simulate keyboard input.",
+      "type": "uiAutomation"
+    },
+    {
+      "question": "How do you test accessibility (a11y) in UI automation?",
+      "answer": "Use Playwright's accessibility snapshot and check ARIA roles.",
+      "type": "uiAutomation"
+    },
+    {
+      "question": "How do you test multi-tab scenarios?",
+      "answer": "Use context.newPage() to open and interact with multiple tabs.",
+      "type": "uiAutomation"
+    }
+  ],
+  "apiAutomation": [
+    {
+      "question": "What is REST API?",
+      "answer": "A REST API is a web service that allows systems to communicate over HTTP using standard methods like GET, POST, PUT, and DELETE.\nIt typically exchanges data in JSON format and is stateless, meaning each request contains all the information needed to process it.\n\nStateless means that each API request is independent, and the server does not store any information about previous requests.\nEvery request must include all the necessary data, such as authentication, so the server can process it on its own.\n\nnote: A SOAP API is a web service that uses XML-based messaging and follows a strict protocol to communicate between systems.It relies on a WSDL file to define the structure of requests and responses, and is commonly used in enterprise systems where security and reliability are important.",
+      "type": "apiAutomation"
+    },
+    {
+      "question": "How do you test API error responses?",
+      "answer": "Send invalid requests and assert error codes/messages.",
+      "type": "apiAutomation"
+    },
+    {
+      "question": "How do you test API authentication?",
+      "answer": "Send requests with/without tokens and assert access.",
+      "type": "apiAutomation"
+    },
+    {
+      "question": "How do you test API rate limiting?",
+      "answer": "Send many requests and assert rate limit errors.",
+      "type": "apiAutomation"
+    },
+    {
+      "question": "How do you test API pagination?",
+      "answer": "Request different pages and assert data and links.",
+      "type": "apiAutomation"
+    },
+    {
+      "question": "How do you test API filtering?",
+      "answer": "Send filter params and assert filtered results.",
+      "type": "apiAutomation"
+    },
+    {
+      "question": "How do you test API performance?",
+      "answer": "Measure response times and assert SLAs.",
+      "type": "apiAutomation"
+    },
+    {
+      "question": "How do you test API security?",
+      "answer": "Test for authentication, authorization, and input validation.",
+      "type": "apiAutomation"
+    },
+    {
+      "question": "How do you test API versioning?",
+      "answer": "Send requests to different versions and assert compatibility.",
+      "type": "apiAutomation"
+    },
+    {
+      "question": "How do you test API JSON schema?",
+      "answer": "Validate response bodies against JSON schemas.",
+      "type": "apiAutomation"
+    }
+  ],
+  "frameworkDesign": [
+    {
+      "question": "What is the benefit of using the Page Object Model?",
+      "answer": "It promotes code reuse and maintainability by abstracting UI interactions.",
+      "type": "frameworkDesign"
+    },
+    {
+      "question": "What is BDD in test automation?",
+      "answer": "Behavior Driven Development encourages collaboration and readable test cases.",
+      "type": "frameworkDesign"
+    },
+    {
+      "question": "How do you manage test data in automation frameworks?",
+      "answer": "Use fixtures, factories, or external files for test data management.",
+      "type": "frameworkDesign"
+    },
+    {
+      "question": "What is the role of a test runner?",
+      "answer": "It orchestrates test execution, reporting, and hooks.",
+      "type": "frameworkDesign"
+    },
+    {
+      "question": "How do you handle configuration in automation frameworks?",
+      "answer": "Use config files or environment variables for flexible settings.",
+      "type": "frameworkDesign"
+    },
+    {
+      "question": "What is test reporting?",
+      "answer": "It provides feedback on test results, failures, and coverage.",
+      "type": "frameworkDesign"
+    },
+    {
+      "question": "How do you implement logging in test automation?",
+      "answer": "Use logging libraries to capture steps, errors, and debug info.",
+      "type": "frameworkDesign"
+    },
+    {
+      "question": "What is a custom assertion?",
+      "answer": "A user-defined check to validate specific conditions in tests.",
+      "type": "frameworkDesign"
+    },
+    {
+      "question": "How do you structure a scalable automation framework?",
+      "answer": "Use modular design, clear folder structure, and reusable components.",
+      "type": "frameworkDesign"
+    },
+    {
+      "question": "What is the advantage of using hooks in test frameworks?",
+      "answer": "Hooks allow setup/teardown logic before/after tests for cleaner code.",
+      "type": "frameworkDesign"
+    }
+  ],
+  "programming": [
+    {
+      "question": "What is the difference between 'let', 'const', and 'var' in JavaScript?",
+      "answer": "'let' and 'const' are block-scoped; 'var' is function-scoped. 'const' cannot be reassigned.",
+      "type": "programming"
+    },
+    {
+      "question": "What is a closure in JavaScript?",
+      "answer": "A closure is a function that retains access to its lexical scope even when executed outside that scope.",
+      "type": "programming"
+    },
+    {
+      "question": "How do you handle asynchronous code in JavaScript?",
+      "answer": "Use callbacks, promises, or async/await for asynchronous operations.",
+      "type": "programming"
+    },
+    {
+      "question": "What is TypeScript and why use it?",
+      "answer": "TypeScript is a superset of JavaScript that adds static typing for better code quality and tooling.",
+      "type": "programming"
+    },
+    {
+      "question": "What is destructuring in JavaScript?",
+      "answer": "Destructuring allows unpacking values from arrays or properties from objects into variables.",
+      "type": "programming"
+    },
+    {
+      "question": "How do you define an interface in TypeScript?",
+      "answer": "Use the 'interface' keyword followed by the interface name and its properties.",
+      "type": "programming"
+    },
+    {
+      "question": "What is a higher-order function?",
+      "answer": "A function that takes another function as an argument or returns a function.",
+      "type": "programming"
+    },
+    {
+      "question": "What is the purpose of 'this' keyword in JavaScript?",
+      "answer": "'this' refers to the object that is executing the current function.",
+      "type": "programming"
+    },
+    {
+      "question": "How do you handle errors in JavaScript?",
+      "answer": "Use try/catch blocks or promise .catch() handlers.",
+      "type": "programming"
+    },
+    {
+      "question": "What are generics in TypeScript?",
+      "answer": "Generics allow you to write reusable and type-safe code components.",
+      "type": "programming"
+    }
+  ],
+  "testStrategy": [
+    {
+      "question": "What is a test plan?",
+      "answer": "A document outlining the scope, approach, resources, and schedule of testing activities.",
+      "type": "testStrategy"
+    },
+    {
+      "question": "What is risk-based testing?",
+      "answer": "Prioritizing tests based on the risk of failure and impact on the business.",
+      "type": "testStrategy"
+    },
+    {
+      "question": "How do you determine test coverage?",
+      "answer": "By mapping requirements to test cases and measuring code or feature coverage.",
+      "type": "testStrategy"
+    },
+    {
+      "question": "What is regression testing?",
+      "answer": "Testing existing functionality after changes to ensure nothing is broken.",
+      "type": "testStrategy"
+    },
+    {
+      "question": "What is exploratory testing?",
+      "answer": "Simultaneous learning, test design, and execution to discover issues not covered by scripted tests.",
+      "type": "testStrategy"
+    },
+    {
+      "question": "How do you decide what to automate?",
+      "answer": "Automate repetitive, high-value, and stable test cases; leave exploratory and frequently changing tests manual.",
+      "type": "testStrategy"
+    },
+    {
+      "question": "What is smoke testing?",
+      "answer": "A quick set of tests to verify basic functionality before deeper testing.",
+      "type": "testStrategy"
+    },
+    {
+      "question": "What is the difference between verification and validation?",
+      "answer": "Verification checks if the product is built right; validation checks if the right product is built.",
+      "type": "testStrategy"
+    },
+    {
+      "question": "How do you handle flaky tests?",
+      "answer": "Investigate root causes, improve stability, and use retries as a last resort.",
+      "type": "testStrategy"
+    },
+    {
+      "question": "What is the role of QA in Agile?",
+      "answer": "QA collaborates throughout the sprint, automates tests, and ensures quality at every stage.",
+      "type": "testStrategy"
+    }
+  ],
+  "cicdDevops": [
+    {
+      "question": "What is CI/CD?",
+      "answer": "Continuous Integration and Continuous Delivery/Deployment automate building, testing, and releasing software.",
+      "type": "cicdDevops"
+    },
+    {
+      "question": "What is the purpose of a build pipeline?",
+      "answer": "To automate code compilation, testing, and deployment steps.",
+      "type": "cicdDevops"
+    },
+    {
+      "question": "How do you trigger automated tests in CI?",
+      "answer": "Configure the pipeline to run tests on code push, PR, or scheduled events.",
+      "type": "cicdDevops"
+    },
+    {
+      "question": "What is a pipeline stage?",
+      "answer": "A logical grouping of related build or deployment steps.",
+      "type": "cicdDevops"
+    },
+    {
+      "question": "How do you handle secrets in CI/CD?",
+      "answer": "Use environment variables or secret managers to store sensitive data.",
+      "type": "cicdDevops"
+    },
+    {
+      "question": "What is the benefit of parallel test execution in CI?",
+      "answer": "It speeds up feedback by running tests concurrently.",
+      "type": "cicdDevops"
+    },
+    {
+      "question": "How do you integrate test reports with CI tools?",
+      "answer": "Publish test results in formats supported by the CI tool for visibility.",
+      "type": "cicdDevops"
+    },
+    {
+      "question": "What is a rollback in deployment?",
+      "answer": "Reverting to a previous stable version if a deployment fails.",
+      "type": "cicdDevops"
+    },
+    {
+      "question": "How do you ensure test environments are consistent?",
+      "answer": "Use infrastructure as code and containerization.",
+      "type": "cicdDevops"
+    },
+    {
+      "question": "What is blue-green deployment?",
+      "answer": "A strategy where two environments (blue and green) are used to reduce downtime during releases.",
+      "type": "cicdDevops"
+    }
+  ],
+  "performanceSecurity": [
+    {
+      "question": "What is load testing?",
+      "answer": "Testing how a system performs under expected user loads.",
+      "type": "performanceSecurity"
+    },
+    {
+      "question": "What is stress testing?",
+      "answer": "Testing how a system behaves under extreme or breaking loads.",
+      "type": "performanceSecurity"
+    },
+    {
+      "question": "What is the difference between performance and scalability testing?",
+      "answer": "Performance tests speed/response; scalability tests how well the system handles growth.",
+      "type": "performanceSecurity"
+    },
+    {
+      "question": "What is SQL injection?",
+      "answer": "A security vulnerability where attackers inject malicious SQL into queries.",
+      "type": "performanceSecurity"
+    },
+    {
+      "question": "How do you test for XSS (Cross-Site Scripting)?",
+      "answer": "Inject scripts into inputs and check if they are executed in the browser.",
+      "type": "performanceSecurity"
+    },
+    {
+      "question": "What is penetration testing?",
+      "answer": "Simulating attacks to find security vulnerabilities.",
+      "type": "performanceSecurity"
+    },
+    {
+      "question": "How do you monitor application performance in production?",
+      "answer": "Use APM tools to track metrics like response time and error rates.",
+      "type": "performanceSecurity"
+    },
+    {
+      "question": "What is a DDoS attack?",
+      "answer": "Distributed Denial of Service—overwhelming a system with traffic.",
+      "type": "performanceSecurity"
+    },
+    {
+      "question": "How do you test API security?",
+      "answer": "Test for authentication, authorization, and input validation.",
+      "type": "performanceSecurity"
+    },
+    {
+      "question": "What is the OWASP Top 10?",
+      "answer": "A list of the 10 most critical web application security risks.",
+      "type": "performanceSecurity"
+    }
+  ],
+  "mobileAutomation": [
+    {
+      "question": "What is Appium?",
+      "answer": "An open-source tool for automating native, mobile web, and hybrid applications on iOS and Android.",
+      "type": "mobileAutomation"
+    },
+    {
+      "question": "How do you locate elements in mobile automation?",
+      "answer": "Use accessibility IDs, XPath, class names, or UIAutomator selectors.",
+      "type": "mobileAutomation"
+    },
+    {
+      "question": "What is the difference between native and hybrid apps?",
+      "answer": "Native apps are built for a specific platform; hybrid apps use web technologies inside a native wrapper.",
+      "type": "mobileAutomation"
+    },
+    {
+      "question": "How do you handle device orientation in tests?",
+      "answer": "Use automation APIs to set and assert orientation changes.",
+      "type": "mobileAutomation"
+    },
+    {
+      "question": "How do you test push notifications?",
+      "answer": "Simulate or trigger notifications and assert their appearance and handling.",
+      "type": "mobileAutomation"
+    },
+    {
+      "question": "What is device farm testing?",
+      "answer": "Running tests on a variety of real devices in the cloud.",
+      "type": "mobileAutomation"
+    },
+    {
+      "question": "How do you automate gestures like swipe and pinch?",
+      "answer": "Use automation APIs to perform touch actions.",
+      "type": "mobileAutomation"
+    },
+    {
+      "question": "How do you handle app permissions in automation?",
+      "answer": "Set permissions via automation APIs or device settings before tests.",
+      "type": "mobileAutomation"
+    },
+    {
+      "question": "How do you test mobile web apps?",
+      "answer": "Use browser automation tools with mobile emulation or real devices.",
+      "type": "mobileAutomation"
+    },
+    {
+      "question": "What is deep linking in mobile apps?",
+      "answer": "A URL that opens a specific page or state within a mobile app.",
+      "type": "mobileAutomation"
+    }
+  ],
+  "hrBehavioral": [
+    {
+      "question": "Tell me about yourself.",
+      "answer": "Hi, I’m Grace Li, a QA Automation Engineer with over seven years of experience in web and mobile testing, specifically within the finance and e-commerce domains.\n\nDuring my past five years at NexJ Systems, I focused on building scalable UI automation frameworks while supporting API testing, large-scale regression testing, and data validation. I collaborated closely with developers, PMs, and DevOps in CI/CD pipeline environments to ensure high-quality, reliable releases.\n\nI’m also passionate about AI-driven testing. I regularly use tools like GitHub Copilot to streamline test development and accelerate defect analysis. Ultimately, I love finding technical solutions that help teams deliver software more efficiently.\n\nI’m now looking for a role where I can bring that same impact to a growing product.",
+      "type": "hrBehavioral"
+    },
+    {
+      "question": "Why do you want to work as a QA Automation Engineer?",
+      "answer": "[Your answer here]",
+      "type": "hrBehavioral"
+    },
+    {
+      "question": "Describe a challenge you faced and how you overcame it.",
+      "answer": "[Your answer here]",
+      "type": "hrBehavioral"
+    },
+    {
+      "question": "How do you handle tight deadlines?",
+      "answer": "[Your answer here]",
+      "type": "hrBehavioral"
+    },
+    {
+      "question": "How do you prioritize your work?",
+      "answer": "[Your answer here]",
+      "type": "hrBehavioral"
+    },
+    {
+      "question": "Describe a time you disagreed with a team member.",
+      "answer": "[Your answer here]",
+      "type": "hrBehavioral"
+    },
+    {
+      "question": "How do you stay motivated during repetitive tasks?",
+      "answer": "[Your answer here]",
+      "type": "hrBehavioral"
+    },
+    {
+      "question": "What is your approach to learning new tools or technologies?",
+      "answer": "[Your answer here]",
+      "type": "hrBehavioral"
+    },
+    {
+      "question": "How do you handle feedback or criticism?",
+      "answer": "[Your answer here]",
+      "type": "hrBehavioral"
+    },
+    {
+      "question": "Describe a successful project you contributed to.",
+      "answer": "[Your answer here]",
+      "type": "hrBehavioral"
+    }
+  ],
+  "qaFundamentals": [
+    {
+      "question": "What is the difference between verification and validation?",
+      "answer": "Verification checks if the product is built right; validation checks if the right product is built.",
+      "type": "qaFundamentals"
+    },
+    {
+      "question": "What is a test case?",
+      "answer": "A set of conditions or variables used to determine if a system works as intended.",
+      "type": "qaFundamentals"
+    },
+    {
+      "question": "What is a bug/defect?",
+      "answer": "A flaw in software that causes it to produce incorrect or unexpected results.",
+      "type": "qaFundamentals"
+    },
+    {
+      "question": "What is the bug life cycle?",
+      "answer": "The process a defect goes through from discovery to closure.",
+      "type": "qaFundamentals"
+    },
+    {
+      "question": "What is exploratory testing?",
+      "answer": "Simultaneous learning, test design, and execution to discover issues not covered by scripted tests.",
+      "type": "qaFundamentals"
+    },
+    {
+      "question": "What is the difference between functional and non-functional testing?",
+      "answer": "Functional tests what the system does; non-functional tests how it performs.",
+      "type": "qaFundamentals"
+    },
+    {
+      "question": "What is acceptance testing?",
+      "answer": "Testing to determine if requirements are met for delivery.",
+      "type": "qaFundamentals"
+    },
+    {
+      "question": "What is a test scenario?",
+      "answer": "A high-level description of what to test, often covering multiple test cases.",
+      "type": "qaFundamentals"
+    },
+    {
+      "question": "What is the purpose of a test report?",
+      "answer": "To communicate test results, coverage, and outstanding issues.",
+      "type": "qaFundamentals"
+    },
+    {
+      "question": "What is root cause analysis?",
+      "answer": "The process of identifying the underlying reason for a defect.",
+      "type": "qaFundamentals"
+    }
+  ]
+}
